@@ -1,0 +1,13 @@
+.terraform/
+key.txt
+key.txt.pub
+authenticate.txt
+plan.out
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
